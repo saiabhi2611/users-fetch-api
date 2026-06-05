@@ -6,7 +6,9 @@ A simple REST API that returns a list of users.
 
 1. Create and activate a virtual environment:
    python -m venv venv
+
    venv\Scripts\activate        # Windows
+   
    source venv/bin/activate     # Mac/Linux
 
 2. Install dependencies:
